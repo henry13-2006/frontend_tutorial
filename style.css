@@ -1,0 +1,19 @@
+.carname{
+    text-align: center;
+}
+.carname{
+    color: rgba(228, 168, 16, 0.863);
+    text-decoration: solid;
+    
+}
+.img{
+     width: 400px; 
+     height: 600px;
+}
+th{
+    border: 1px solid black;
+
+}
+td{
+    border: 1px solid black;
+}
